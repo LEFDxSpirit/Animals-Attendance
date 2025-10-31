@@ -1,0 +1,33 @@
+import java.util.List;
+import java.util.ArrayList;
+import java.util.Collections;
+
+public class AppCollections{
+
+  List<Cat> cats = new ArrayList<>();
+  cats.add(new Cat("Cosmo");
+  cats.add(new Cat("Shelby");
+
+  List<Dog> dogs = new ArrayList<>();
+  dogs.add(new Dog("Cliffard");
+  dogs.add(new Dog("Shepard");
+  dogs.add(new Dog("Bluey");
+
+  List<Animal> pets = new ArrayList<>();
+
+  for(int i = 0; i < cats.size(); i++;)
+    {
+    pets.add(cats.get(i));
+    }
+  for(int i = 0; i < dogs.size(); i++;){
+    pets.add(dogs.get(i));
+  }
+  System.out.println("Pets: " + pets);
+
+  Collection.sort(pets);
+
+  System.out.println("Sorted pets" + pets);
+
+
+
+}
